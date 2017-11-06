@@ -4,7 +4,7 @@ Good commit messages serve at least three important purposes:
 * To help the future maintainers to find out why a particular change was made to the code or why a specific feature was added.
 
 ### DO
-* Start the summary line with "Added", "Fixed", "Changed".
+* Start the summary line like you are giving a command. The line should start with a verb such as: "Added", "Fixed", "Changed", "Edit".
 
 ### DONT
 * End the summary line with a period
