@@ -8,6 +8,7 @@ Name:
 Tags:
 * feature
 * bug
+* hotfix
 
 Title:
 * Very short summary of the branch
