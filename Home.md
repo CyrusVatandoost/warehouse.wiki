@@ -1,5 +1,7 @@
 Welcome to the warehouse wiki!
 
+Any collaborator of this repository is welcomed to make edits to this wiki.
+
 ### Getting Started
 * [Installing Warehouse](https://github.com/CyrusVatandoost/warehouse/wiki/Installation)
 * [How to Use GitHub](https://github.com/CyrusVatandoost/warehouse/wiki/How-to-Use-GitHub)
