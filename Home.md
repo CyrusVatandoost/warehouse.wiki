@@ -9,3 +9,4 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 ### Documentation
 * [Naming Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Naming-Convention)
 * [Writing Commit Messages](https://github.com/CyrusVatandoost/warehouse/wiki/Writing-Commit-Messages)
+* [Creating new Branches](https://github.com/CyrusVatandoost/warehouse/wiki/Creating-New-Branches)
