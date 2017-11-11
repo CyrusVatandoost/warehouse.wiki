@@ -27,8 +27,10 @@ Title:
 * Very short summary of the branch
 
 ### Stable
+* This is a stable release of the software.
 
 ### Master
+* This is the branch where all the features and issued get merged in. Checking for other issues goes here before moving up to `stable`.
 
 ### Feature
 
