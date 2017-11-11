@@ -12,8 +12,7 @@ The main repository will always hold two evergreen branches:
 * `stable`
 * `master`
 
-When creating new branches, please follow the syntax:
-> name/tag/title
+When creating new branches, please follow the syntax: name/tag/title
 > cyrus/feature/login-page
 
 Name:
