@@ -3,6 +3,7 @@ Welcome to the WareHouse wiki!
 Any collaborator of this repository is welcomed to make edits to this wiki.
 
 ### Getting Started
+* [What is GitHub?](https://www.youtube.com/watch?v=w3jLJU7DT5E)
 * [Installing Warehouse](https://github.com/CyrusVatandoost/warehouse/wiki/Installation)
 * [How to Use GitHub](https://github.com/CyrusVatandoost/warehouse/wiki/How-to-Use-GitHub)
 
