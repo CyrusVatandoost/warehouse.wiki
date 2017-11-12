@@ -21,6 +21,7 @@ Pull Requests
 * [Creating a Pull Request](https://github.com/blog/1943-how-to-write-the-perfect-pull-request)
 
 Issues
+* [Mastering Issues](https://guides.github.com/features/issues/)
 
 Projects
 * Works just like Trello.
