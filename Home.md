@@ -11,7 +11,10 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 * [Naming Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Naming-Convention)
 * [Writing Commit Messages](https://github.com/CyrusVatandoost/warehouse/wiki/Writing-Commit-Messages)
 * [Branching](https://github.com/CyrusVatandoost/warehouse/wiki/Branching)
+
+### Software Features
 * [Login Documentation](https://github.com/CyrusVatandoost/warehouse/wiki/Login-Documentation)
+
 ### Devs
 * Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful)
 
