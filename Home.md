@@ -10,3 +10,8 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 * [Naming Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Naming-Convention)
 * [Writing Commit Messages](https://github.com/CyrusVatandoost/warehouse/wiki/Writing-Commit-Messages)
 * [Branching](https://github.com/CyrusVatandoost/warehouse/wiki/Branching)
+
+### Devs
+
+### QA
+* Read guides on making [Issues](https://guides.github.com/features/issues/).
