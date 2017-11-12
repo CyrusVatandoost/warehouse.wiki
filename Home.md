@@ -13,6 +13,7 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 * [Branching](https://github.com/CyrusVatandoost/warehouse/wiki/Branching)
 
 ### Devs
+* Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful)
 
 ### QA
 * Read guides on making [Issues](https://guides.github.com/features/issues/).
