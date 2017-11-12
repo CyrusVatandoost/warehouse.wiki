@@ -18,7 +18,7 @@ Branches
 Pull Requests
 * [About Pull Requests](https://help.github.com/articles/about-pull-requests/)
 * [Creating a Pull Request](https://help.github.com/articles/creating-a-pull-request/)
-* [Creating a Pull Request](https://github.com/blog/1943-how-to-write-the-perfect-pull-request)
+* [How to Write the Perfect Pull Request](https://github.com/blog/1943-how-to-write-the-perfect-pull-request)
 
 Issues
 * [Mastering Issues](https://guides.github.com/features/issues/)
