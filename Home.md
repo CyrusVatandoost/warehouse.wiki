@@ -15,8 +15,10 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 ### Software Features
 * [Login Documentation](https://github.com/CyrusVatandoost/warehouse/wiki/Login-Documentation)
 
+## Collaborators
+
 ### Developers
 * Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful)
 
-### QA
+### Business Analysts/Quality Assurance
 * Read guides on making [Issues](https://guides.github.com/features/issues/).
