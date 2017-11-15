@@ -19,6 +19,14 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 ### Software Features
 * [Login Documentation](https://github.com/CyrusVatandoost/warehouse/wiki/Login-Documentation)
 
+### software Tools
+* XAMPP
+* PHP
+* Apache
+* MySQL
+* [Bootstap](http://getbootstrap.com/)
+* [Layoutit!](http://www.layoutit.com)
+
 
 ## Collaborators
 
