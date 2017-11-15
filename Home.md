@@ -21,7 +21,7 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 
 ### Developers
 * Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful)
-* [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention)
+* Please follow the [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention) to make the software's code organized.
 
 ### Business Analysts/Quality Assurance
 * Read guides on making [Issues](https://guides.github.com/features/issues/).
