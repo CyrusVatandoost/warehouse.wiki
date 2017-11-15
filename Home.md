@@ -15,9 +15,6 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * [Branching](https://github.com/CyrusVatandoost/warehouse/wiki/Branching)
 * [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention)
 
-### Software Features
-* [Login Documentation](https://github.com/CyrusVatandoost/warehouse/wiki/Login-Documentation)
-
 ### Software Tools
 * XAMPP
 * PHP
@@ -25,6 +22,9 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * MySQL
 * [Bootstap](http://getbootstrap.com/)
 * [Layoutit!](http://www.layoutit.com)
+
+### Software Features
+* [Login Documentation](https://github.com/CyrusVatandoost/warehouse/wiki/Login-Documentation)
 
 ### Database
 * @Dan, make a wiki page here!
