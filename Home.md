@@ -1,7 +1,6 @@
-Welcome to the WareHouse wiki!
+### Welcome to the WareHouse wiki!
 
 Any collaborator of this repository is welcomed to make edits to this wiki.
-
 
 ## Introduction
 
