@@ -5,7 +5,7 @@ Tab index size: 2 spaces
 
 ### Indention:
 * Variant: Stroustrup indention style
-* `if (x == y) {`
+`if (x == y) {`
     `something();`
 `}`
 `else {`
