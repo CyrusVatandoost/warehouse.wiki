@@ -13,10 +13,10 @@ The main repository will always hold two evergreen branches:
 * `master`
 
 When creating new branches, please follow the syntax: name/tag/title
-> cyrus/feature/login-page
+* `cyrus/feature/login-page`
 
 Name:
-* Your first name only
+* Your first name or nickname
 
 Tags:
 * feature
@@ -24,16 +24,20 @@ Tags:
 * hotfix
 
 Title:
-* Very short summary of the branch
+* Very short summary of the branch. Preferably less than 50 characters
 
 ### Stable
-* This is a stable release of the software.
+* This is a stable release of the software. A 'stable' update would be created every sprint or deliverable.
 
 ### Master
 * This is the branch where all the features and issued get merged in. Checking for other issues goes here before moving up to `stable`.
 
 ### Feature
+* When adding a new feature such as a new page, create a new `feature` branch to make your changes in.
 
 ### Issue
+* When fixing an issue that would take time, create a new `issue` branch for you to fix the issue on.
 
 ### Hotfix
+* Whenever there's an issue or bug that needs to be fixed as soon as possible, create a `hotfix` branch.
+* This can also be for minor issues that can be fixed in less than an hour or so.
