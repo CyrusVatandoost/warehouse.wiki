@@ -1,6 +1,6 @@
 ### Welcome to the WareHouse wiki!
 
-Any collaborator of this repository is welcomed to make edits to this wiki.
+This wiki was made for anyone else who will be using, developing, and maintaining WareHouse. Any collaborator of this repository is welcomed to make edits to this wiki.
 
 ## Introduction
 
