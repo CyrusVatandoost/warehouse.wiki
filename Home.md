@@ -20,7 +20,7 @@ Any collaborator of this repository is welcomed to make edits to this wiki.
 ## Collaborators
 
 ### Developers
-* Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful)
+* Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful).
 * Please follow the [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention) to make the software's code organized.
 
 ### Business Analysts/Quality Assurance
