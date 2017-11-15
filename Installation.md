@@ -8,4 +8,6 @@
 5. Turn on XAMPP together with APACHE and MySQL of XAMPP.
 6. Go to `localhost/warehouse` in any web browser to access the web application.
 
+If you want to edit the WareHouse files from your PC, go to `GitHub Desktop` > `Repository` > `Show in Explorer`
+
 At this point you would see the WareHouse website. If that doesn't work please contact Cyrus.
