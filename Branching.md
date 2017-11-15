@@ -12,6 +12,8 @@ The main repository will always hold two evergreen branches:
 * `stable`
 * `master`
 
+## Branch Naming Convention
+
 When creating new branches, please follow the syntax: name/tag/title
 * `cyrus/feature/login-page`
 
@@ -25,6 +27,8 @@ Tags:
 
 Title:
 * Very short summary of the branch. Preferably less than 50 characters
+
+## Types of Tags
 
 ### Stable
 * This is a stable release of the software. A 'stable' update would be created every sprint or deliverable.
