@@ -1,7 +1,12 @@
 Tab index size: 2 spaces
 
 ### Comments:
-* For .html/.htm/.php files, comments are made like this `<!-- comment here -->`
+* For .html/.htm/.php files, comments are made like this `<!-- inline comment -->`
+````
+<!---
+This is a comment block.
+Amazing.
+--->
 
 ### Indention:
 * Variant: Stroustrup indention style
