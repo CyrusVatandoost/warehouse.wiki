@@ -31,6 +31,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * @Dan, make a wiki page here!
 
 ## Collaborators
+Based on what your job is, make sure you read your respective parts before making any changes to the repository.
 
 ### Developers
 * Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful).
