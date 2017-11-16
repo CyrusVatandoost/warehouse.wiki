@@ -1,10 +1,11 @@
 This login function is heavily based on fethica's PHP-Login, if you have further questions, please refer to https://github.com/fethica/PHP-Login
 # Installing the user database
-You could use the login.sql that is included in the login folder. You could also use the code below to create one yourself.
+You could use the warehousedb.sql included in the repository.
+
+But if you want to test the login function alone, you could use the login.sql that is included in the login folder. You could also use the code below to create one yourself.
 
     CREATE TABLE `members` (
     `id` char(23) NOT NULL,
-    `username` varchar(65) NOT NULL DEFAULT '',
     `password` varchar(65) NOT NULL DEFAULT '',
     `email` varchar(65) NOT NULL,
     `verified` tinyint(1) NOT NULL DEFAULT '0',
@@ -28,9 +29,14 @@ You could use the login.sql that is included in the login folder. You could also
 # Adding the current session to the pages of WareHouse
 If a certain page in the WareHouse is restricted to a certain member or if the user has to login to access it. Please add the code below before the html code of that page. (It has to be written at the top before the html code started for it work!)
 
-    <?php require "login/loginheader.php"; ?>
+    <?php
+    session_start();
+      if (!isset($_SESSION['email'])) {
+        return header("location:login/main_login.php"); //Where location is where you want to redirect
+    }
+    ?>
 
-**NOTE**: This would redirect the user, who isn't logged in, to the login page if he/she wanted to access a restricted page. To change the redirection page, please edit the loginheader.php in the login folder.
+**NOTE**: This would redirect the user, who isn't logged in, to the login page if he/she wanted to access a restricted page.
 
 # Verifying a new user
 
