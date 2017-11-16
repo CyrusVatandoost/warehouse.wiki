@@ -15,6 +15,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * [Branching](https://github.com/CyrusVatandoost/warehouse/wiki/Branching)
 * [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention)
 * [Summary on Collaborating](https://github.com/CyrusVatandoost/warehouse/wiki/Summary-on-How-to-Collaborate)
+* [Tips for Making Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/)
 
 ### Software Tools and Libraries
 * XAMPP
