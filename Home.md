@@ -14,6 +14,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * [Writing Commit Messages](https://github.com/CyrusVatandoost/warehouse/wiki/Writing-Commit-Messages)
 * [Branching](https://github.com/CyrusVatandoost/warehouse/wiki/Branching)
 * [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention)
+* [Summary on Collaborating](https://github.com/CyrusVatandoost/warehouse/wiki/Summary-on-How-to-Collaborate)
 
 ### Software Tools and Libraries
 * XAMPP
@@ -34,6 +35,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 Based on what your job is, make sure you read your respective parts before making any changes to the repository.
 
 ### Developers
+* Please follow the guide on [How to Collaborate](https://github.com/CyrusVatandoost/warehouse/wiki/Summary-on-How-to-Collaborate) before editing anything.
 * Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful).
 * Please follow the [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention) to make the software's code organized.
 * For icons, use [Material Icon](https://material.io/icons)'s Library. Check the [guide](http://google.github.io/material-design-icons/#icon-font-for-the-web) on how to use the icons.
