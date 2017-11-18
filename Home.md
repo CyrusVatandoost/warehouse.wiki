@@ -16,6 +16,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention)
 * [Summary on Collaborating](https://github.com/CyrusVatandoost/warehouse/wiki/Summary-on-How-to-Collaborate)
 * [Tips for Making Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/)
+* [Database Naming Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Database-Naming-Convention)
 
 ### Software Tools and Libraries
 * XAMPP
@@ -40,6 +41,7 @@ Based on what your job is, make sure you read your respective parts before makin
 * Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful).
 * Please follow the [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention) to make the software's code organized.
 * For icons, use [Material Icon](https://material.io/icons)'s Library. Check the [guide](http://google.github.io/material-design-icons/#icon-font-for-the-web) on how to use the icons.
+* For editing or accessing the database, follow the [Database Naming Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Database-Naming-Convention).
 
 ### Business Analysts/Quality Assurance
 * Read guides on making [Issues](https://guides.github.com/features/issues/).
