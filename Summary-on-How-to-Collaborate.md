@@ -11,6 +11,6 @@
 
 6. Once complete with your part, go to the GitHub website and create a new "Pull Request". Select `mater` as the base and your branch to merge it into. Please add a proper title and description. Read on [Tips for Making Pull Requests](http://blog.ploeh.dk/2015/01/15/10-tips-for-better-pull-requests/) for help.
 
-7. Only `Cyrus` can accept or deny your request. If denied, he will tell you on what to change. No one else please as of now.
+7. Only `Cyrus` can accept or deny your request. If denied, he will tell you on what to change. No one else should merge as of now, please (unless it's from your branch to another branch of your own if ever you had two branches for some reason).
 
 8. `Cyrus` will merge once you have done your part successful.
