@@ -21,11 +21,11 @@ At this point you would see the WareHouse website. If that doesn't work please c
 * Carousel
 * [GitHub Desktop](https://desktop.github.com/)
 
-### Instructions
+### Instructions for Windows
 1. Open and login GitHub Desktop using your GitHub account.
 2. Go to the [WareHouse](https://github.com/CyrusVatandoost/warehouse) repository and click `clone or download` then `open in desktop`.
 3. GitHub Desktop will receive that request and ask where to download the repository. Put it inside the `htdocs` folder of your XAMPP.
-4. Change vhosts. Go to the 'xampp/apache/conf/extra/httpd-vhosts.conf'. Append this to the file:
+4. Change vhosts. Go to the 'xampp/apache/conf/extra/httpd-vhosts.conf'. Assuming your `xampp` folder is just inside C:/, Append this to the file:
 ```
 # VirtualHost for WAREHOUSE.DEV
 <VirtualHost warehouse.dev:80>
@@ -38,6 +38,5 @@ At this point you would see the WareHouse website. If that doesn't work please c
   </Directory>
 </VirtualHost>
 ```
-Assuming that is where your `xampp` folder is.
-5. Change hosts
-6. Hope and pray it works.
+5. Change hosts. Go to "C:\Windows\System32\drivers\etc". Copy `hosts` to another folder. Append `127.0.0.1 warehouse.dev` to the file.
+6. Restart XAMPP. Try accessing `warehouse.dev` on your browser and see if it works. If it doesn't, go to `localhost/warehouse/public`. Hope and pray it works.
