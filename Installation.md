@@ -1,17 +1,18 @@
-## Installing (the one with Laravel)
+## Installing WareHouse (the one with Laravel)
 
-### Requirements
-* XAMPP
-* Laravel 5.5
-* PHP 7+
-* Carousel
-* [GitHub Desktop](https://desktop.github.com/)
+### Required Programs to Install Beforehand
+* [XAMPP](https://www.apachefriends.org/index.html) with PHP version 7 and up (to check what version of PHP you have, run `php -v` in cmd.
+* [Composer](https://getcomposer.org/)
+* [Laravel](https://laravel.com/docs/5.5). However you are not required to install this because this should be together with the clone from GitHub.
+* [GitHub Desktop](https://desktop.github.com/) (or manual cloning using Git if you are that type of person).
 
 ### Instructions for Windows
 1. Open and login GitHub Desktop using your GitHub account.
 2. Go to the [WareHouse](https://github.com/CyrusVatandoost/warehouse) repository and click `clone or download` then `open in desktop`.
 3. GitHub Desktop will receive that request and ask where to download the repository. Put it inside the `htdocs` folder of your XAMPP.
-4. Change vhosts. Go to the 'xampp/apache/conf/extra/httpd-vhosts.conf'. Assuming your `xampp` folder is just inside C:/, Append this to the file:
+4. Open cmd and change the directory to the WareHouse folder (usually `C:/xampp/htdocs/warehouse').
+5. Make sure you have [Composer](https://getcomposer.org/) installed. Run `composer validate`. If it says that it needs to update, update through `composer update`.
+6. Change vhosts. Go to the 'xampp/apache/conf/extra/httpd-vhosts.conf'. Assuming your `xampp` folder is just inside C:/, Append this to the file:
 ```
 # VirtualHost for WAREHOUSE.DEV
 <VirtualHost warehouse.dev:80>
@@ -24,8 +25,8 @@
   </Directory>
 </VirtualHost>
 ```
-5. Change hosts. Go to "C:\Windows\System32\drivers\etc". Copy `hosts` to another folder. Append `127.0.0.1 warehouse.dev` to the file. Then you can copy it back to the original folder so that it can be replaced. Editing the file from it's original folder isn't allowed by Windows.
-6. Restart XAMPP. Try accessing `warehouse.dev` on your browser and see if it works. If it doesn't, go to `localhost/warehouse/public`. Hope and pray it works.
+7. Change hosts. Go to "C:\Windows\System32\drivers\etc". Copy `hosts` to another folder. Append `127.0.0.1 warehouse.dev` to the file. Then you can copy it back to the original folder so that it can be replaced. Editing the file from it's original folder isn't allowed by Windows.
+8. Restart XAMPP. Try accessing `warehouse.dev` on your browser and see if it works. If it doesn't, go to `localhost/warehouse/public`. Hope and pray it works.
 
 ### Installing for MacOS
 1. [Install Here](https://www.microsoft.com/en-ph/windows/)
