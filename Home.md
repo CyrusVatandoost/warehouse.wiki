@@ -25,7 +25,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * Apache
 * MySQL
 * [Laravel](https://laravel.com/docs/5.5)
-* [Composer](https://getcomposer.org/)
+* [Composer](https://getcomposer.org/) and it's [components](http://getbootstrap.com/docs/3.3/components/)
 * [Bootstap](http://getbootstrap.com/)
 * [Layoutit!](http://www.layoutit.com)
 * [Material Icons](https://material.io/icons)
