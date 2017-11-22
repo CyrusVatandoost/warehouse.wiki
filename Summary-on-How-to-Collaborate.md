@@ -13,4 +13,4 @@
 
 7. Only `Cyrus` can accept or deny your request. If denied, he will tell you on what to change. No one else should merge as of now, please (unless it's from your branch to another branch of your own if ever you had two branches for some reason).
 
-8. `Cyrus` will merge once you have done your part successful.
+8. `Cyrus` will merge once you have done your part successfully.
