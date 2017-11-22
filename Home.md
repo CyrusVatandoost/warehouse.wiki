@@ -33,7 +33,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * [Login Documentation](https://github.com/CyrusVatandoost/warehouse/wiki/Login-Documentation)
 
 ### Database
-* @Dan, make a wiki page here!
+* [WareHouse Database](https://github.com/CyrusVatandoost/warehouse/wiki/Warehouse-Database)
 
 ## Collaborators
 Based on what your job is, make sure you read your respective parts before making any changes to the repository.
