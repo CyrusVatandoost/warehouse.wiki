@@ -24,6 +24,7 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * PHP
 * Apache
 * MySQL
+* [Laravel](https://laravel.com/docs/5.5)
 * [Bootstap](http://getbootstrap.com/)
 * [Layoutit!](http://www.layoutit.com)
 * [Material Icons](https://material.io/icons)
@@ -39,7 +40,7 @@ Based on what your job is, make sure you read your respective parts before makin
 
 ### Developers
 * Please follow the guide on [How to Collaborate](https://github.com/CyrusVatandoost/warehouse/wiki/Summary-on-How-to-Collaborate) before editing anything.
-* We're gonna be using [Laravel Basics](https://github.com/CyrusVatandoost/warehouse/wiki/Laravel-Basics) for our PHP Framework.
+* We're gonna be using [Laravel](https://laravel.com/docs/5.5) for our PHP Framework. Please read [Laravel Basics](https://github.com/CyrusVatandoost/warehouse/wiki/Laravel-Basics).
 * Use [Layoutit!](http://www.layoutit.com) to add pre-made components for the site (really useful).
 * Please follow the [Coding Convention](https://github.com/CyrusVatandoost/warehouse/wiki/Coding-Convention) to make the software's code organized.
 * For icons, use [Material Icon](https://material.io/icons)'s Library. Check the [guide](http://google.github.io/material-design-icons/#icon-font-for-the-web) on how to use the icons.
