@@ -20,11 +20,12 @@ This wiki was made for anyone else who will be using, developing, and maintainin
 * [Laravel Basics](https://github.com/CyrusVatandoost/warehouse/wiki/Laravel-Basics)
 
 ### Software Tools and Libraries
-* XAMPP
+* [XAMPP](https://www.apachefriends.org/index.html)
 * PHP
 * Apache
 * MySQL
 * [Laravel](https://laravel.com/docs/5.5)
+* [Composer](https://getcomposer.org/)
 * [Bootstap](http://getbootstrap.com/)
 * [Layoutit!](http://www.layoutit.com)
 * [Material Icons](https://material.io/icons)
