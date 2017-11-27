@@ -28,7 +28,7 @@
 </VirtualHost>
 ```
 9. Change hosts. Go to "C:\Windows\System32\drivers\etc". Copy `hosts` to another folder. Append `127.0.0.1 warehouse.dev` to the file. Then you can copy it back to the original folder so that it can be replaced. Editing the file from it's original folder isn't allowed by Windows.
-10.. Restart XAMPP. Try accessing `warehouse.dev` on your browser and see if it works. If it doesn't, go to `localhost/warehouse/public`. Hope and pray it works.
+10. Restart XAMPP. Try accessing `warehouse.dev` on your browser and see if it works. If it doesn't, go to `localhost/warehouse/public`. Hope and pray it works.
 
 ### Installing for MacOS
 1. [Install Here](https://www.microsoft.com/en-ph/windows/)
